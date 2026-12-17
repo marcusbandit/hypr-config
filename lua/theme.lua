@@ -84,13 +84,9 @@ M.shadow = M.rgba("shadow", "ee")
 
 -- decoration.rounding is the emulator bezel; per-window rules cap at 20, the
 -- global does not, so `window` is applied per-rule and `bezel` globally.
---
--- Sharp corners, temporarily (2026-12-17). To revert, set window = 15 and
--- bezel = 30. Everything else reads these two values (lua/look.lua,
--- lua/rules.lua), so nothing else needs touching.
 M.rounding = {
-    window = 0,  -- was 15, temporarily 0
-    bezel  = 0,  -- was 30, temporarily 0
+    window = 15,
+    bezel  = 30,
 }
 
 M.floating = { active = M.rgb("mint"), inactive = "rgba(00000000)" }
